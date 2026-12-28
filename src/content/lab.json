@@ -1,0 +1,764 @@
+[
+  {
+    "id": "L1",
+    "s": 0,
+    "src": 4,
+    "t": "Проценты",
+    "q": "A price rises by 25% and then falls by 20%. What is the net change?",
+    "a": ["+5%", "0%", "−5%", "+10%", "−10%"],
+    "k": 1,
+    "x": "Умножай коэффициенты. 1,25 × 0,8 = 1. Вторая доля берётся от новой цены."
+  },
+  {
+    "id": "L2",
+    "s": 0,
+    "src": 4,
+    "t": "Уравнения",
+    "q": "Solve 3(2x − 1) = 2x + 17.",
+    "a": ["4", "7", "3", "5", "10"],
+    "k": 3,
+    "x": "Раскрой скобки. 6x − 3 = 2x + 17, поэтому 4x = 20."
+  },
+  {
+    "id": "L3",
+    "s": 0,
+    "src": 4,
+    "t": "Степени",
+    "q": "If 4ˣ = 32, find x.",
+    "a": ["5/2", "3", "2", "5", "4/5"],
+    "k": 0,
+    "x": "Приведи к основанию 2. Получится 2x = 5."
+  },
+  {
+    "id": "L4",
+    "s": 0,
+    "src": 4,
+    "t": "Геометрия",
+    "q": "A right triangle has legs of length 6 and 8. What is its circumradius?",
+    "a": ["10", "7", "4", "5", "3"],
+    "k": 3,
+    "x": "Гипотенуза равна √(36 + 64) = 10. Она служит диаметром описанной окружности."
+  },
+  {
+    "id": "L5",
+    "s": 0,
+    "src": 4,
+    "t": "Вероятность",
+    "q": "A bag contains 3 red and 5 blue balls. Two are drawn without replacement. Probability both are red?",
+    "a": ["3/28", "9/64", "3/8", "1/4", "6/64"],
+    "k": 0,
+    "x": "После первого красного остаётся 2 из 7. Умножь 3/8 на 2/7."
+  },
+  {
+    "id": "L6",
+    "s": 0,
+    "src": 4,
+    "t": "Функции",
+    "q": "What is the domain of f(x) = √(5 − 2x) / (x − 1)?",
+    "a": ["x < 2.5", "x ≥ 2.5", "x ≤ 2.5 and x ≠ 1", "x ≤ 2.5", "1 < x ≤ 2.5"],
+    "k": 2,
+    "x": "Под корнем допустим ноль, в знаменателе нет. Реши 5 − 2x ≥ 0 и исключи 1."
+  },
+  {
+    "id": "L7",
+    "s": 0,
+    "src": 4,
+    "t": "Логарифмы",
+    "q": "Solve log₂(x − 1) + log₂(x + 1) = 3.",
+    "a": ["3", "±3", "4", "9", "2"],
+    "k": 0,
+    "x": "Область x > 1. Объедини логарифмы. x² − 1 = 8, подходит только 3."
+  },
+  {
+    "id": "L8",
+    "s": 0,
+    "src": 4,
+    "t": "Статистика",
+    "q": "The mean of 6 values is 14. Removing one value leaves a mean of 12. Which value was removed?",
+    "a": ["26", "16", "24", "20", "22"],
+    "k": 2,
+    "x": "Суммы до и после равны 84 и 60. Разность равна 24."
+  },
+  {
+    "id": "L9",
+    "s": 0,
+    "src": 4,
+    "t": "Комбинаторика",
+    "q": "How many committees of 3 can be chosen from 6 people?",
+    "a": ["120", "18", "15", "36", "20"],
+    "k": 4,
+    "x": "Порядок не важен. Делим 6 × 5 × 4 на число перестановок тройки, 3! = 6."
+  },
+  {
+    "id": "L10",
+    "s": 0,
+    "src": 4,
+    "t": "Неравенства",
+    "q": "Solve (x − 2)(x + 3) < 0.",
+    "a": ["x < −3 or x > 2", "−2 < x < 3", "−3 < x < 2", "−3 ≤ x ≤ 2", "x > 2"],
+    "k": 2,
+    "x": "Произведение отрицательно между корнями, где множители разных знаков."
+  },
+  {
+    "id": "L11",
+    "s": 0,
+    "src": 4,
+    "t": "Тригонометрия",
+    "q": "For acute θ, sin θ = 3/5. Find tan θ.",
+    "a": ["4/3", "4/5", "5/3", "9/16", "3/4"],
+    "k": 4,
+    "x": "По тождеству cos θ = 4/5. Раздели синус на косинус."
+  },
+  {
+    "id": "L12",
+    "s": 0,
+    "src": 4,
+    "t": "Координаты",
+    "q": "Which line is perpendicular to y = 2x + 3 and passes through (2, 1)?",
+    "a": ["y = 2x − 3", "y = −x/2 + 2", "y = −2x + 5", "y = x/2", "y = −x/2"],
+    "k": 1,
+    "x": "Произведение наклонов равно −1. Подставь точку в y = −x/2 + b и получи b = 2."
+  },
+  {
+    "id": "L13",
+    "s": 0,
+    "src": 4,
+    "t": "Системы",
+    "q": "If x + y = 7 and xy = 10, find x² + y².",
+    "a": ["39", "49", "69", "21", "29"],
+    "k": 4,
+    "x": "Вычти удвоенное произведение из квадрата суммы. 49 − 20 = 29."
+  },
+  {
+    "id": "L14",
+    "s": 0,
+    "src": 4,
+    "t": "Модули",
+    "q": "How many real solutions does ∣2x − 3∣ = x have?",
+    "a": ["0", "2", "1", "3", "Infinitely many"],
+    "k": 1,
+    "x": "Обе ветви дают допустимые значения x = 3 и x = 1."
+  },
+  {
+    "id": "L15",
+    "s": 0,
+    "src": 4,
+    "t": "Объём",
+    "q": "The radius of a cylinder doubles and its height halves. By what factor does its volume change?",
+    "a": ["4", "1", "1/2", "2", "8"],
+    "k": 3,
+    "x": "В V = πr²h радиус входит в квадрате. Множитель равен 4 × 0,5."
+  },
+  {
+    "id": "L16",
+    "s": 1,
+    "src": 4,
+    "t": "Дедукция",
+    "q": "All tutors are graduates. No graduate is a trainee. Which statement follows?",
+    "a": [
+      "All graduates are tutors",
+      "No tutor is a trainee",
+      "Some trainees are tutors",
+      "All trainees are tutors",
+      "Some graduates are trainees"
+    ],
+    "k": 1,
+    "x": "Вложи множество наставников в множество выпускников. Оно тоже не пересекается со стажёрами."
+  },
+  {
+    "id": "L17",
+    "s": 1,
+    "src": 4,
+    "t": "Данные",
+    "q": "In 2024 a club had 80 members, 30% female. In 2025 it had 100 members, 28% female. How did the number of female members change?",
+    "a": ["Down by 2", "Up by 2", "Down by 4", "Up by 4", "Unchanged"],
+    "k": 3,
+    "x": "Сравни абсолютные числа. 80 × 0,30 = 24, затем 100 × 0,28 = 28."
+  },
+  {
+    "id": "L18",
+    "s": 1,
+    "src": 4,
+    "t": "Условия",
+    "q": "If a file is encrypted, a lock icon appears. No icon appears. What follows?",
+    "a": [
+      "The file is not encrypted",
+      "The file is empty",
+      "The file is encrypted",
+      "The file is damaged",
+      "Nothing follows"
+    ],
+    "k": 0,
+    "x": "Из A ⇒ B следует ¬B ⇒ ¬A. Здесь наблюдаем отсутствие обязательного признака."
+  },
+  {
+    "id": "L19",
+    "s": 1,
+    "src": 4,
+    "t": "Множества",
+    "q": "Of 60 students, 35 code in Python, 28 in Java and 10 in neither. How many use both?",
+    "a": ["3", "17", "23", "13", "10"],
+    "k": 3,
+    "x": "Хотя бы один язык знают 50 человек. В сумме 35 + 28 повторно учтены 13."
+  },
+  {
+    "id": "L20",
+    "s": 1,
+    "src": 4,
+    "t": "Порядок",
+    "q": "L finishes before M. N finishes after M but before K. J finishes before L. Who is third?",
+    "a": ["M", "J", "L", "N", "K"],
+    "k": 0,
+    "x": "Собери цепочку J → L → M → N → K."
+  },
+  {
+    "id": "L21",
+    "s": 1,
+    "src": 4,
+    "t": "Отрицание",
+    "q": "Negate “Every team submitted at least one report.”",
+    "a": [
+      "No team submitted a report",
+      "Every team submitted one report",
+      "Some team submitted no reports",
+      "One team submitted two reports",
+      "Some team submitted a report"
+    ],
+    "k": 2,
+    "x": "Для опровержения «все» достаточно одного контрпримера."
+  },
+  {
+    "id": "L22",
+    "s": 1,
+    "src": 4,
+    "t": "Темп работы",
+    "q": "Three identical printers print 90 pages in 5 minutes. How many pages do two print in 8 minutes?",
+    "a": ["96", "72", "120", "108", "144"],
+    "k": 0,
+    "x": "Один принтер печатает 90 / 15 = 6 страниц в минуту. Всего 16 принтеро-минут."
+  },
+  {
+    "id": "L23",
+    "s": 1,
+    "src": 4,
+    "t": "Сравнение",
+    "q": "Shop A sells 3 kg for €7.50, B sells 5 kg for €12. How much cheaper per kg is B?",
+    "a": ["€0.50", "€0.25", "€0.10", "€0.05", "€0.15"],
+    "k": 2,
+    "x": "Сравни цену килограмма. 2,50 − 2,40 = 0,10."
+  },
+  {
+    "id": "L24",
+    "s": 1,
+    "src": 4,
+    "t": "Аргументация",
+    "q": "Cyclists in a survey slept longer than drivers. Which claim needs more evidence?",
+    "a": [
+      "The groups differed in sleep",
+      "The survey included drivers",
+      "Cyclists were surveyed",
+      "Sleep was compared",
+      "Cycling causes longer sleep"
+    ],
+    "k": 4,
+    "x": "Наблюдение показывает связь. Для причинного вывода нужно исключить влияние других факторов."
+  },
+  {
+    "id": "L25",
+    "s": 1,
+    "src": 4,
+    "t": "Доли",
+    "q": "A train has 120 seats. It is 75% full. At a stop 18 leave and 12 board. What fraction of seats is occupied now?",
+    "a": ["65%", "80%", "70%", "72%", "68%"],
+    "k": 2,
+    "x": "Было 90, стало 84. Раздели 84 на 120."
+  },
+  {
+    "id": "L26",
+    "s": 1,
+    "src": 4,
+    "t": "Необходимое условие",
+    "q": "Access is granted only if the badge is valid. Which case violates this rule?",
+    "a": [
+      "Valid badge without access",
+      "Invalid badge without access",
+      "Valid badge with access",
+      "Nobody requests access",
+      "Access with an invalid badge"
+    ],
+    "k": 4,
+    "x": "Only if вводит необходимое условие. Нарушение возникает при доступе без действительного пропуска."
+  },
+  {
+    "id": "L27",
+    "s": 1,
+    "src": 4,
+    "t": "Среднее",
+    "q": "Group A has 20 students averaging 70. Group B has 30 averaging 80. Combined mean?",
+    "a": ["75", "76", "74", "78", "72"],
+    "k": 1,
+    "x": "Взвесь по численности. (20 × 70 + 30 × 80) / 50 = 76."
+  },
+  {
+    "id": "L28",
+    "s": 1,
+    "src": 4,
+    "t": "Гарантия",
+    "q": "A drawer holds 8 socks of each of 4 colours. How many must you take blindly to guarantee 3 of one colour?",
+    "a": ["3", "8", "12", "13", "9"],
+    "k": 4,
+    "x": "В худшем случае получишь по два каждого цвета. Девятый даст тройку."
+  },
+  {
+    "id": "L29",
+    "s": 1,
+    "src": 4,
+    "t": "Маршруты",
+    "q": "A bus leaves every 18 minutes from 08:00. You arrive at 09:05. How long until the next bus?",
+    "a": ["5 min", "7 min", "9 min", "13 min", "11 min"],
+    "k": 1,
+    "x": "Следующий рейс через 4 × 18 минут после начала, в 09:12."
+  },
+  {
+    "id": "L30",
+    "s": 1,
+    "src": 4,
+    "t": "Условная доля",
+    "q": "40 of 100 applicants passed. Of the 40, 16 studied online. What percentage of successful applicants studied online?",
+    "a": ["16%", "60%", "25%", "40%", "64%"],
+    "k": 3,
+    "x": "Основание доли задаёт слово successful. Делим 16 на 40."
+  },
+  {
+    "id": "L31",
+    "s": 2,
+    "src": 4,
+    "t": "Скорость",
+    "q": "A car accelerates uniformly from 4 to 16 m/s in 6 s. Distance travelled?",
+    "a": ["72 m", "60 m", "96 m", "36 m", "48 m"],
+    "k": 1,
+    "x": "При постоянном ускорении средняя скорость равна полусумме крайних, 10 м/с. Умножь на 6 с."
+  },
+  {
+    "id": "L32",
+    "s": 2,
+    "src": 4,
+    "t": "Динамика",
+    "q": "A 4 kg block is pulled horizontally with 22 N against 6 N friction. Acceleration?",
+    "a": ["7 m/s²", "5.5 m/s²", "1.5 m/s²", "4 m/s²", "16 m/s²"],
+    "k": 3,
+    "x": "Равнодействующая равна 22 − 6 = 16 Н. По второму закону Ньютона a = F/m."
+  },
+  {
+    "id": "L33",
+    "s": 2,
+    "src": 4,
+    "t": "Электричество",
+    "q": "A 6 Ω and a 3 Ω resistor are connected in parallel across 12 V. Total current?",
+    "a": ["6 A", "2 A", "4 A", "1.33 A", "9 A"],
+    "k": 0,
+    "x": "В обеих ветвях напряжение одинаково. Сложи токи 12/6 и 12/3."
+  },
+  {
+    "id": "L34",
+    "s": 2,
+    "src": 4,
+    "t": "Энергия",
+    "q": "A 2 kg object falls 5 m from rest. Ignore drag. Use g = 10 m/s². Final speed?",
+    "a": ["5 m/s", "20 m/s", "50 m/s", "10 m/s", "100 m/s"],
+    "k": 3,
+    "x": "Из mgh = mv²/2 масса сокращается. v = √(2gh) = 10 м/с."
+  },
+  {
+    "id": "L35",
+    "s": 2,
+    "src": 4,
+    "t": "Волны",
+    "q": "A wave has frequency 250 Hz and wavelength 1.2 m. Find its speed.",
+    "a": ["300 m/s", "208 m/s", "250 m/s", "30 m/s", "500 m/s"],
+    "k": 0,
+    "x": "За период волна проходит одну длину волны. v = λf."
+  },
+  {
+    "id": "L36",
+    "s": 3,
+    "src": 4,
+    "t": "Моль",
+    "q": "How many moles are in 9 g of water (18 g/mol)?",
+    "a": ["2", "1", "0.5", "18", "0.25"],
+    "k": 2,
+    "x": "Количество вещества n = m/M = 9/18."
+  },
+  {
+    "id": "L37",
+    "s": 3,
+    "src": 4,
+    "t": "Растворы",
+    "q": "Dilute 100 mL of 2 M solution to a final volume of 500 mL. New concentration?",
+    "a": ["0.4 M", "0.2 M", "1 M", "10 M", "0.5 M"],
+    "k": 0,
+    "x": "Количество растворённого вещества постоянно. C₂ = C₁V₁/V₂."
+  },
+  {
+    "id": "L38",
+    "s": 3,
+    "src": 4,
+    "t": "Строение атома",
+    "q": "How many electrons does ²³Na⁺ have? Atomic number 11.",
+    "a": ["11", "12", "10", "23", "22"],
+    "k": 2,
+    "x": "У нейтрального атома 11 электронов. Заряд +1 означает потерю одного."
+  },
+  {
+    "id": "L39",
+    "s": 3,
+    "src": 4,
+    "t": "Кислоты",
+    "q": "If [H⁺] = 10⁻⁴ mol/L, what is the pH?",
+    "a": ["−4", "10", "7", "0.0001", "4"],
+    "k": 4,
+    "x": "pH = −log₁₀[H⁺]. Минус меняет знак показателя."
+  },
+  {
+    "id": "L40",
+    "s": 3,
+    "src": 4,
+    "t": "Реакции",
+    "q": "2H₂ + O₂ → 2H₂O. With 5 mol H₂ and 2 mol O₂, how many moles of water can form at most?",
+    "a": ["2", "5", "4", "7", "3"],
+    "k": 2,
+    "x": "На 2 моль кислорода уйдут 4 моль водорода. Кислород закончится первым."
+  },
+  {
+    "id": "L41",
+    "s": 3,
+    "src": 4,
+    "t": "Окисление",
+    "q": "Oxidation number of sulfur in SO₄²⁻?",
+    "a": ["+4", "−2", "+8", "−6", "+6"],
+    "k": 4,
+    "x": "Четыре атома кислорода дают −8. До общего −2 не хватает +6."
+  },
+  {
+    "id": "L42",
+    "s": 3,
+    "src": 4,
+    "t": "Связи",
+    "q": "Which compound is predominantly ionic?",
+    "a": ["CH₄", "NaCl", "H₂O", "CO₂", "NH₃"],
+    "k": 1,
+    "x": "Металл натрий и неметалл хлор образуют решётку ионов Na⁺ и Cl⁻."
+  },
+  {
+    "id": "L43",
+    "s": 3,
+    "src": 4,
+    "t": "Газы",
+    "q": "An ideal gas at constant pressure is heated from 300 K to 450 K. Initial volume 2 L. Final volume?",
+    "a": ["4 L", "1 L", "2.5 L", "1.33 L", "3 L"],
+    "k": 4,
+    "x": "При постоянном давлении V/T постоянно. 2 × 450/300 = 3."
+  },
+  {
+    "id": "L44",
+    "s": 3,
+    "src": 4,
+    "t": "Органика",
+    "q": "Which formula represents an alcohol?",
+    "a": ["CH₃COOH", "CH₃CH₂OH", "CH₃CHO", "C₂H₆", "CH₃OCH₃"],
+    "k": 1,
+    "x": "У этанола группа OH связана с насыщенным углеродом. В кислоте она входит в COOH."
+  },
+  {
+    "id": "L45",
+    "s": 3,
+    "src": 4,
+    "t": "Катализ",
+    "q": "What does a catalyst lower?",
+    "a": [
+      "Energy of products",
+      "Reaction enthalpy",
+      "Equilibrium constant",
+      "Activation energy",
+      "Mass of reactants"
+    ],
+    "k": 3,
+    "x": "Катализатор даёт путь с меньшим энергетическим барьером, сохраняя положение равновесия."
+  },
+  {
+    "id": "L46",
+    "s": 4,
+    "src": 4,
+    "t": "Углеводы",
+    "q": "Which polysaccharide stores glucose in animals?",
+    "a": ["Cellulose", "Glycogen", "Chitin", "Starch", "Pectin"],
+    "k": 1,
+    "x": "Гликоген запасается в печени и мышцах. Растения запасают крахмал."
+  },
+  {
+    "id": "L47",
+    "s": 4,
+    "src": 4,
+    "t": "Клетка",
+    "q": "Where does translation of mRNA occur?",
+    "a": [
+      "Lysosomes",
+      "Golgi cisternae",
+      "Cell wall",
+      "Ribosomes",
+      "Centrioles"
+    ],
+    "k": 3,
+    "x": "Рибосома считывает кодоны и собирает белок."
+  },
+  {
+    "id": "L48",
+    "s": 4,
+    "src": 4,
+    "t": "Генетика",
+    "q": "For Aa × Aa with complete dominance, probability of the recessive phenotype?",
+    "a": ["1/4", "1/2", "3/4", "1", "0"],
+    "k": 0,
+    "x": "Из четырёх равновероятных комбинаций только aa проявляет рецессивный признак."
+  },
+  {
+    "id": "L49",
+    "s": 4,
+    "src": 4,
+    "t": "ДНК",
+    "q": "Double-stranded DNA contains 22% adenine. What percentage is guanine?",
+    "a": ["22%", "44%", "56%", "28%", "11%"],
+    "k": 3,
+    "x": "Тимина тоже 22%. Остаток 56% делится поровну между G и C."
+  },
+  {
+    "id": "L50",
+    "s": 4,
+    "src": 4,
+    "t": "Деление",
+    "q": "A diploid cell has 16 chromosomes. How many in each normal gamete after meiosis?",
+    "a": ["8", "16", "32", "4", "64"],
+    "k": 0,
+    "x": "Мейоз уменьшает число наборов вдвое."
+  },
+  {
+    "id": "L51",
+    "s": 4,
+    "src": 4,
+    "t": "Растения",
+    "q": "Which tissue carries water from roots to leaves?",
+    "a": ["Phloem", "Epidermis", "Xylem", "Cambium", "Cork"],
+    "k": 2,
+    "x": "Воду и минералы переносит ксилема. Флоэма переносит продукты фотосинтеза."
+  },
+  {
+    "id": "L52",
+    "s": 4,
+    "src": 4,
+    "t": "Экология",
+    "q": "Which organism is a primary producer?",
+    "a": ["Green alga", "Rabbit", "Wolf", "Mushroom", "Earthworm"],
+    "k": 0,
+    "x": "Зелёные водоросли создают органические вещества за счёт энергии света."
+  },
+  {
+    "id": "L53",
+    "s": 4,
+    "src": 4,
+    "t": "Физиология",
+    "q": "Where does gas exchange mainly occur in human lungs?",
+    "a": ["Trachea", "Bronchi", "Alveoli", "Diaphragm", "Larynx"],
+    "k": 2,
+    "x": "Тонкие стенки альвеол и капилляров позволяют газам диффундировать."
+  },
+  {
+    "id": "L54",
+    "s": 4,
+    "src": 4,
+    "t": "Мембрана",
+    "q": "A red blood cell is placed in pure water. What happens initially?",
+    "a": [
+      "Water leaves",
+      "No net flux",
+      "It produces a cell wall",
+      "It divides",
+      "Water enters"
+    ],
+    "k": 4,
+    "x": "Внутри концентрация растворённых веществ выше. Вода поступает внутрь по осмосу."
+  },
+  {
+    "id": "L55",
+    "s": 4,
+    "src": 4,
+    "t": "Ферменты",
+    "q": "Why can extreme heat stop an enzyme working?",
+    "a": [
+      "It becomes DNA",
+      "It gains chromosomes",
+      "Its active site changes shape",
+      "It loses all atoms",
+      "It becomes a lipid"
+    ],
+    "k": 2,
+    "x": "При денатурации меняется пространственная структура белка и форма активного центра."
+  },
+  {
+    "id": "L56",
+    "s": 5,
+    "src": 4,
+    "t": "Главная мысль",
+    "q": "What is the main finding?",
+    "a": [
+      "More students joined",
+      "Morning use rose",
+      "Costs fell",
+      "Exams were cancelled",
+      "Longer hours shifted visits later"
+    ],
+    "k": 4,
+    "x": "Число посетителей за день осталось прежним, но изменилось время визитов.",
+    "passage": "For six weeks a library stayed open two hours later than usual. Evening visits rose while morning visits fell. The daily total remained stable. Since this shift coincided with exams, staff plan to repeat the trial during an ordinary teaching period."
+  },
+  {
+    "id": "L57",
+    "s": 5,
+    "src": 4,
+    "t": "Детали",
+    "q": "How long did the trial last?",
+    "a": ["Two weeks", "Six weeks", "Six days", "One year", "Three months"],
+    "k": 1,
+    "x": "Срок эксперимента указан в первом предложении.",
+    "passage": "For six weeks a library stayed open two hours later than usual. Evening visits rose while morning visits fell. The daily total remained stable. Since this shift coincided with exams, staff plan to repeat the trial during an ordinary teaching period."
+  },
+  {
+    "id": "L58",
+    "s": 5,
+    "src": 4,
+    "t": "Лексика",
+    "q": "What does “stable” mean here?",
+    "a": [
+      "Increasing",
+      "Unsafe",
+      "Unmeasured",
+      "Very small",
+      "Almost unchanged"
+    ],
+    "k": 4,
+    "x": "Слово описывает суточную посещаемость, которая почти не менялась.",
+    "passage": "For six weeks a library stayed open two hours later than usual. Evening visits rose while morning visits fell. The daily total remained stable. Since this shift coincided with exams, staff plan to repeat the trial during an ordinary teaching period."
+  },
+  {
+    "id": "L59",
+    "s": 5,
+    "src": 4,
+    "t": "Вывод",
+    "q": "Why is a second trial useful?",
+    "a": [
+      "To reduce shelf space",
+      "To check the pattern outside exam season",
+      "To recruit staff",
+      "To test a new building",
+      "To count books"
+    ],
+    "k": 1,
+    "x": "Повтор без экзаменов позволит отделить влияние сезона от влияния расписания.",
+    "passage": "For six weeks a library stayed open two hours later than usual. Evening visits rose while morning visits fell. The daily total remained stable. Since this shift coincided with exams, staff plan to repeat the trial during an ordinary teaching period."
+  },
+  {
+    "id": "L60",
+    "s": 5,
+    "src": 4,
+    "t": "Ссылки в тексте",
+    "q": "What does “this shift” refer to?",
+    "a": [
+      "A new location",
+      "A change in tuition",
+      "A rise in total users",
+      "A change in visit times",
+      "New staff hours only"
+    ],
+    "k": 3,
+    "x": "Указатель отсылает к падению утренних и росту вечерних посещений.",
+    "passage": "For six weeks a library stayed open two hours later than usual. Evening visits rose while morning visits fell. The daily total remained stable. Since this shift coincided with exams, staff plan to repeat the trial during an ordinary teaching period."
+  },
+  {
+    "id": "L61",
+    "s": 5,
+    "src": 4,
+    "t": "Цель текста",
+    "q": "Why did researchers use paired streets?",
+    "a": [
+      "To map bus stops",
+      "To compare similar settings",
+      "To measure traffic speed",
+      "To recruit residents",
+      "To plant new trees"
+    ],
+    "k": 1,
+    "x": "При сходной ширине улиц проще сопоставить участки с разной тенью.",
+    "passage": "Researchers paired streets of similar width, one shaded by trees and the other exposed. At noon on two summer days, they recorded lower surface temperatures on the shaded streets. Their conclusion is tentative because observations span only two days. Air temperature was not measured."
+  },
+  {
+    "id": "L62",
+    "s": 5,
+    "src": 4,
+    "t": "Детали",
+    "q": "Which quantity was measured directly?",
+    "a": [
+      "Air temperature",
+      "Tree age",
+      "Electricity use",
+      "Surface temperature",
+      "Humidity"
+    ],
+    "k": 3,
+    "x": "Указан тип измерения surface. Воздух отдельно не измеряли.",
+    "passage": "Researchers paired streets of similar width, one shaded by trees and the other exposed. At noon on two summer days, they recorded lower surface temperatures on the shaded streets. Their conclusion is tentative because observations span only two days. Air temperature was not measured."
+  },
+  {
+    "id": "L63",
+    "s": 5,
+    "src": 4,
+    "t": "Лексика",
+    "q": "Which word best replaces “tentative”?",
+    "a": ["Provisional", "Certain", "Incorrect", "Permanent", "Unrelated"],
+    "k": 0,
+    "x": "Авторы осторожны из-за короткого периода наблюдения. Вывод предварительный.",
+    "passage": "Researchers paired streets of similar width, one shaded by trees and the other exposed. At noon on two summer days, they recorded lower surface temperatures on the shaded streets. Their conclusion is tentative because observations span only two days. Air temperature was not measured."
+  },
+  {
+    "id": "L64",
+    "s": 5,
+    "src": 4,
+    "t": "Ограничения",
+    "q": "Which claim goes beyond the evidence?",
+    "a": [
+      "Some surfaces were cooler",
+      "The study lasted two days",
+      "Streets were paired",
+      "Shade lowers air temperature year-round",
+      "Readings were taken at noon"
+    ],
+    "k": 3,
+    "x": "Измеряли поверхность только два дня. Вывод о воздухе за весь год не обоснован.",
+    "passage": "Researchers paired streets of similar width, one shaded by trees and the other exposed. At noon on two summer days, they recorded lower surface temperatures on the shaded streets. Their conclusion is tentative because observations span only two days. Air temperature was not measured."
+  },
+  {
+    "id": "L65",
+    "s": 5,
+    "src": 4,
+    "t": "Метод",
+    "q": "What would address the seasonal limitation?",
+    "a": [
+      "Repeat measurements in different months",
+      "Use one street",
+      "Measure faster",
+      "Remove all trees",
+      "Ignore shaded areas"
+    ],
+    "k": 0,
+    "x": "Повторение в разные месяцы расширяет сезонный охват.",
+    "passage": "Researchers paired streets of similar width, one shaded by trees and the other exposed. At noon on two summer days, they recorded lower surface temperatures on the shaded streets. Their conclusion is tentative because observations span only two days. Air temperature was not measured."
+  }
+]

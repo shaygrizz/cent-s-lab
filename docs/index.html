@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="referrer" content="no-referrer" /><title>
+    CEnT-S Lab · Подготовка к экзамену
+  </title>
+  <link rel="stylesheet" href="app.css" />
+  <header>
+    <div class="bar">
+      <button class="brand" onclick="go(0)"><span>∑</span>CEnT-S Lab</button>
+      <nav></nav>
+      <select id="uni" aria-label="Профиль поступления">
+        <option>Все вузы</option>
+        <option>Sapienza</option>
+        <option>Trento</option>
+        <option>Ca’ Foscari</option>
+      </select>
+    </div>
+  </header>
+  <main></main>
+  <dialog id="zoom">
+    <button onclick="this.parentNode.close()">Закрыть ×</button
+    ><img alt="Задание крупным планом" />
+  </dialog>
+  <script src="data.js"></script>
+  <script src="visuals.js"></script>
+  <script src="app.js"></script>
+</html>

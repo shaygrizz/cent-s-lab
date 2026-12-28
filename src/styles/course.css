@@ -1,0 +1,257 @@
+nav button {
+  padding: 10px 11px;
+}
+.courseIntro {
+  display: grid;
+  grid-template-columns: 1fr 210px;
+  align-items: center;
+  gap: 44px;
+  padding: 38px 0;
+}
+.courseIntro h1 {
+  margin: 14px 0;
+}
+.courseIntro p {
+  max-width: 680px;
+  margin: 15px 0 24px;
+}
+.counter strong {
+  font-size: 56px;
+  color: var(--a);
+}
+.courseGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.unit {
+  padding: 20px;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 32px 1fr 20px;
+  gap: 12px;
+  align-items: center;
+}
+.unit span:last-child {
+  color: var(--a);
+}
+.lesson {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.lesson h1 {
+  margin: 12px 0 22px;
+}
+.lesson p {
+  color: #c9d6da;
+  font-size: 18px;
+  line-height: 1.74;
+  margin: 16px 0;
+}
+.lesson section {
+  scroll-margin-top: 18px;
+  margin: 36px 0;
+}
+.lesson h2 {
+  margin: 20px 0;
+}
+.jumpLinks {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.equation {
+  font:
+    24px/1.6 Georgia,
+    serif;
+  color: #9efbea;
+  background: #092322;
+  border-left: 3px solid var(--a);
+  padding: 15px 24px;
+  margin-top: 22px;
+  overflow-wrap: anywhere;
+}
+.demo {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 14px;
+  align-items: center;
+  background: #060e10;
+  border: 1px solid #1b3837;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.demo .scene {
+  height: 345px;
+}
+.demo svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.settings {
+  padding: 22px;
+}
+.settings p,
+.lesson .pack p {
+  font-size: 16px;
+}
+.settings input {
+  padding: 0;
+  width: 100%;
+  margin: 13px 0 22px;
+  accent-color: var(--a);
+}
+output {
+  color: var(--a);
+  font: 18px monospace;
+}
+#caption {
+  font:
+    17px/1.5 Consolas,
+    monospace;
+  color: #ffd28b;
+  margin: 18px 0;
+}
+.worked {
+  border-top: 1px solid var(--border);
+  padding: 22px 0;
+}
+.worked h3 {
+  margin: 12px 0;
+}
+.worked ol {
+  padding-left: 28px;
+}
+.worked li {
+  padding: 6px 0 6px 10px;
+  color: #cbd6d9;
+  font-size: 17px;
+}
+.worked li::marker {
+  font-weight: bold;
+  color: var(--a);
+}
+.pack {
+  margin: 20px 0;
+  border: 1px solid #223338;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+.pack p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+.pack input {
+  width: 100%;
+}
+.pack label {
+  display: block;
+}
+.pack small {
+  display: block;
+}
+.lesson #choices .item div {
+  overflow: hidden;
+}
+.lesson #choices .item small {
+  text-overflow: ellipsis;
+}
+.settings label {
+  display: block;
+}
+.lesson .stack button {
+  padding: 14px 16px;
+}
+.unit b {
+  font-weight: 550;
+  font-size: 17px;
+}
+.lesson .item small {
+  white-space: nowrap;
+}
+#materialMessage {
+  color: #ffce82;
+}
+@media (max-width: 1120px) {
+  .bar {
+    padding: 16px 0;
+  }
+  nav {
+    order: 3;
+    width: 100%;
+  }
+}
+@media (max-width: 720px) {
+  .bar nav {
+    flex-wrap: wrap;
+  }
+  .bar nav button {
+    padding: 8px 9px;
+  }
+  .courseIntro,
+  .courseGrid,
+  .demo {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .courseIntro {
+    padding: 20px 0;
+  }
+  .counter strong {
+    font-size: 32px;
+  }
+  .lesson p {
+    font-size: 16px;
+  }
+  .demo .scene {
+    height: 245px;
+  }
+  .settings {
+    padding: 12px 16px 18px;
+  }
+  .equation {
+    font-size: 20px;
+    padding: 12px;
+  }
+  .unit {
+    padding: 14px;
+  }
+  .lesson h1 {
+    font-size: 32px;
+  }
+  .worked li {
+    font-size: 16px;
+  }
+  .lesson .label {
+    font-size: 11px;
+  }
+  .lesson input {
+    min-width: 0;
+  }
+  .jumpLinks {
+    gap: 5px;
+  }
+  .jumpLinks button {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .lesson .section {
+    margin-bottom: 0;
+  }
+}
+
+.terms {
+  margin-top: 18px;
+  color: #b6ccd6;
+  font-size: 15px;
+}
+.pack input::file-selector-button {
+  background: #103837;
+  border: 1px solid #2c6d64;
+  border-radius: 8px;
+  color: #cef8ef;
+  padding: 9px 13px;
+  margin-right: 12px;
+  cursor: pointer;
+}

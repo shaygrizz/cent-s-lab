@@ -1,0 +1,8 @@
+node_modules/
+*.log
+*.local
+.env*
+private/
+**/CEnT-S-materials.json
+**/photo/
+**/bank/
